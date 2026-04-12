@@ -401,3 +401,7 @@ Estry powstają z kondensacji alkoholu i kwasu karboksylowego.
 ## Zadanie 39: Glukoza i Fruktoza
 
 **Odpowiedź:** **B** (izomerami), uzasadnienie: **2** (mają ten sam wzór sumaryczny, ale inne wzory strukturalne)
+
+## Zadanie 40: Zapach śledzi
+
+**Odpowiedź:** **C** (amin), w celu usunięcia: **2** zmyjemy zimną wodą
