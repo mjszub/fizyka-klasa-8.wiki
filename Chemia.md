@@ -1,5 +1,4 @@
 ---
-https://docs.google.com/viewer?url=https://github.com/user-attachments/files/26661708/CHEMIA.8.-.ZAGADNIENIA.pdf
 [CHEMIA 8 - ZAGADNIENIA.pdf](https://github.com/user-attachments/files/26661708/CHEMIA.8.-.ZAGADNIENIA.pdf)
 
 ## Zadanie 1: Dysocjacja Elektrolityczna Kwasu Siarkowego VI
