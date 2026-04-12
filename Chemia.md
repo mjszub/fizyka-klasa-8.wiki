@@ -1,6 +1,5 @@
-Użytkownik chce, żebym rozwiązał test z chemii klasy 8, a także przygotował ścigę. Test ma 40 zadań i 57 punktów.
-
-Zadam się za analizę i rozwiązanie każdego zadania systematycznie, a następnie przygotowę ścigę z najważniejszymi pojęciami.# Rozwiązanie Testu z Chemii Klasa 8
+---
+[CHEMIA 8 - ZAGADNIENIA.pdf](https://github.com/user-attachments/files/26661708/CHEMIA.8.-.ZAGADNIENIA.pdf)
 
 ## Zadanie 1: Dysocjacja Elektrolityczna Kwasu Siarkowego VI
 
@@ -9,8 +8,6 @@ Zadam się za analizę i rozwiązanie każdego zadania systematycznie, a następ
 **H₂SO₄ →(H₂O) 2H⁺ + SO₄²⁻**
 
 **Uzasadnienie:** Kwas siarkowy(VI) dysocjuje całkowicie, wydzielając 2 jony wodoru i 1 jon siarczanowy z ładunkiem -2.
-
----
 
 ## Zadanie 2: Prawdziwość Zdań
 
